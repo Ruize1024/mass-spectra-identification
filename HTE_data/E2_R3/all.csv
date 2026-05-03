@@ -1,0 +1,6 @@
+﻿#Peaks: + TIC Scan - E2-R3.D (E2-R3.D)
+#
+Peak,Center X,Area,Area %,Height,Max Y,Base Peak,Type,Width,SNR,Capacity Factor,Name,Cpd,Plates,PlatesPerMeter,Resolution,Saturated,Symmetry,TailingFactor,FWHM,Notes,RI
+1,4.161,58208211.78,100,41867510.43,42733980,91.1,,0.109,,,,,,,,,1.79,,0.019,,
+2,6.115,16237819.74,27.9,835305.15,1664198,4,,0.777,,,,,,,,,3.52,,0.297,,
+3,9.895,2402686.66,4.13,317207.43,1342982,4,,0.391,,,,,,,,S,8.42,,0.102,,

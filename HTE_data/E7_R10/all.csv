@@ -1,0 +1,7 @@
+﻿#Peaks: + TIC Scan (E7-R10.D)
+#
+Peak,Center X,Area,Area %,Height,Max Y,Base Peak,Type,Width,SNR,Capacity Factor,Name,Cpd,Plates,PlatesPerMeter,Resolution,Saturated,Symmetry,TailingFactor,FWHM,Notes,RI
+1,5.378,1484442.16,1.88,71339.67,1066851,4,,0.685,,,,,,,,,0.44,,0.46,,
+2,7.339,78909677.83,100,17107373.6,18106166,200,,0.223,,,,,,,,,2,,0.062,,
+3,9.293,2205009.85,2.79,1216552.33,2409742,59,,0.142,,,,,,,,,2.42,,0.021,,
+4,9.847,19007600.06,24.09,8986768.24,10213383,59,,0.16,,,,,,,,,4.95,,0.024,,

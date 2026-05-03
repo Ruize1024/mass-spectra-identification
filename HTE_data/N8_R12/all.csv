@@ -1,0 +1,7 @@
+﻿#Peaks: + TIC Scan - 5180-12-crude.D (5180-12-crude.D)
+#
+Peak,Center X,Area,Area %,Height,Max Y,Base Peak,Type,Width,SNR,Capacity Factor,Name,Cpd,Plates,PlatesPerMeter,Resolution,Saturated,Symmetry,TailingFactor,FWHM,Notes,RI
+1,4.391,18359620.13,100,13749395.36,14234375,71.1,,0.108,,,,,,,,,2,,0.019,,
+2,8.671,201843.77,1.1,37292.43,511283,4,,0.213,,,,,,,,,0.13,,0.101,,
+3,9.834,1328495.7,7.24,161016.04,657784,4,,0.379,,,,,,,,,7.6,,0.116,,
+4,10.449,204373.99,1.11,131491.3,625645,4,,0.099,,,,,,,,,2.07,,0.021,,

@@ -1,0 +1,6 @@
+﻿#Peaks: + TIC Scan - U5-R2.D (U5-R2.D)
+#
+Peak,Center X,Area,Area %,Height,Max Y,Base Peak,Type,Width,SNR,Capacity Factor,Name,Cpd,Plates,PlatesPerMeter,Resolution,Saturated,Symmetry,TailingFactor,FWHM,Notes,RI
+1,6.683,76435639.37,100,45178621.04,45604296,131.1,,0.135,,,,,,,,,5.09,,0.016,,
+2,9.868,5772399.75,7.55,1843849.46,2468351,59,,0.095,,,,,,,,,3.04,,0.052,,
+3,9.942,3987440.58,5.22,1017835.98,1641962,130,,0.243,,,,,,,,,7.61,,0.047,,

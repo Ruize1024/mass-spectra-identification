@@ -1,0 +1,216 @@
+Peak 10 in reaction E2_R1 belongs to category 1.
+Peak 6 in reaction E3_R1 belongs to category 1.
+Peak 8 in reaction E4_R1 belongs to category 1.
+Peak 6 in reaction E6_R1 belongs to category 1.
+Peak 11 in reaction E7_R1 belongs to category 1.
+Peak 7 in reaction E8_R1 belongs to category 1.
+Peak 7 in reaction N1_R1 belongs to category 1.
+Peak 6 in reaction N2_R1 belongs to category 1.
+Peak 4 in reaction N5_R1 belongs to category 1.
+Peak 6 in reaction N7_R1 belongs to category 1.
+Peak 6 in reaction N8_R1 belongs to category 1.
+Peak 8 in reaction U1_R1 belongs to category 1.
+Peak 5 in reaction U4_R1 belongs to category 1.
+Peak 5 in reaction U6_R1 belongs to category 1.
+Peak 6 in reaction U7_R1 belongs to category 1.
+Peak 4 in reaction U8_R1 belongs to category 1.
+
+Peak 18 in reaction E2_R1 belongs to category 2.
+
+Peak 24 in reaction E2_R1 belongs to category 3.
+Peak 30 in reaction E7_R1 belongs to category 3.
+Peak 25 in reaction E8_R1 belongs to category 3.
+Peak 23 in reaction N1_R1 belongs to category 3.
+Peak 15 in reaction N2_R1 belongs to category 3.
+Peak 7 in reaction N3_R1 belongs to category 3.
+Peak 12 in reaction N5_R1 belongs to category 3.
+Peak 18 in reaction N7_R1 belongs to category 3.
+Peak 12 in reaction U5_R1 belongs to category 3.
+Peak 11 in reaction U6_R1 belongs to category 3.
+Peak 14 in reaction U7_R1 belongs to category 3.
+Peak 12 in reaction U8_R1 belongs to category 3.
+
+Peak 3 in reaction E2_R2 belongs to category 4.
+Peak 19 in reaction N5_R2 belongs to category 4.
+Peak 6 in reaction N8_R2 belongs to category 4.
+Peak 8 in reaction U3_R2 belongs to category 4.
+Peak 11 in reaction U7_R2 belongs to category 4.
+
+Peak 4 in reaction E2_R2 belongs to category 5.
+
+Peak 2 in reaction E2_R6 belongs to category 6.
+Peak 4 in reaction E4_R6 belongs to category 6.
+Peak 1 in reaction N1_R6 belongs to category 6.
+Peak 6 in reaction N2_R6 belongs to category 6.
+Peak 3 in reaction N8_R6 belongs to category 6.
+Peak 2 in reaction U3_R6 belongs to category 6.
+
+Peak 13 in reaction E2_R6 belongs to category 7.
+Peak 14 in reaction E2_R6 belongs to category 7.
+Peak 15 in reaction E4_R6 belongs to category 7.
+Peak 16 in reaction E4_R6 belongs to category 7.
+Peak 6 in reaction E7_R6 belongs to category 7.
+Peak 21 in reaction E8_R6 belongs to category 7.
+Peak 16 in reaction N1_R6 belongs to category 7.
+Peak 19 in reaction N2_R6 belongs to category 7.
+Peak 20 in reaction N2_R6 belongs to category 7.
+Peak 21 in reaction N2_R6 belongs to category 7.
+Peak 10 in reaction N5_R6 belongs to category 7.
+Peak 11 in reaction N5_R6 belongs to category 7.
+Peak 12 in reaction N5_R6 belongs to category 7.
+Peak 11 in reaction N7_R6 belongs to category 7.
+Peak 9 in reaction N8_R6 belongs to category 7.
+Peak 10 in reaction N8_R6 belongs to category 7.
+Peak 11 in reaction N8_R6 belongs to category 7.
+Peak 10 in reaction U1_R6 belongs to category 7.
+Peak 11 in reaction U1_R6 belongs to category 7.
+Peak 10 in reaction U3_R6 belongs to category 7.
+Peak 11 in reaction U3_R6 belongs to category 7.
+Peak 12 in reaction U3_R6 belongs to category 7.
+Peak 11 in reaction U4_R6 belongs to category 7.
+Peak 13 in reaction U6_R6 belongs to category 7.
+Peak 14 in reaction U6_R6 belongs to category 7.
+Peak 12 in reaction U7_R6 belongs to category 7.
+Peak 13 in reaction U7_R6 belongs to category 7.
+
+Peak 18 in reaction E2_R6 belongs to category 8.
+Peak 27 in reaction E8_R6 belongs to category 8.
+Peak 28 in reaction E8_R6 belongs to category 8.
+Peak 21 in reaction N1_R6 belongs to category 8.
+Peak 23 in reaction N2_R6 belongs to category 8.
+Peak 15 in reaction N5_R6 belongs to category 8.
+Peak 15 in reaction U3_R6 belongs to category 8.
+Peak 16 in reaction U3_R6 belongs to category 8.
+
+Peak 22 in reaction E2_R6 belongs to category 9.
+
+Peak 7 in reaction E2_R10 belongs to category 10.
+Peak 16 in reaction N1_R10 belongs to category 10.
+
+Peak 13 in reaction E2_R10 belongs to category 11.
+Peak 5 in reaction E3_R10 belongs to category 11.
+Peak 28 in reaction E4_R10 belongs to category 11.
+Peak 25 in reaction E6_R10 belongs to category 11.
+Peak 19 in reaction N1_R10 belongs to category 11.
+Peak 11 in reaction N5_R10 belongs to category 11.
+Peak 9 in reaction N7_R10 belongs to category 11.
+Peak 16 in reaction U7_R10 belongs to category 11.
+
+Peak 5 in reaction E3_R8 belongs to category 12.
+Peak 4 in reaction E6_R8 belongs to category 12.
+Peak 5 in reaction U3_R8 belongs to category 12.
+
+Peak 6 in reaction E3_R8 belongs to category 13.
+
+Peak 6 in reaction E3_R9 belongs to category 14.
+Peak 6 in reaction N1_R9 belongs to category 14.
+Peak 9 in reaction N2_R9 belongs to category 14.
+Peak 5 in reaction N3_R9 belongs to category 14.
+Peak 11 in reaction N5_R9 belongs to category 14.
+Peak 7 in reaction N7_R9 belongs to category 14.
+Peak 12 in reaction U1_R9 belongs to category 14.
+Peak 6 in reaction U4_R9 belongs to category 14.
+Peak 9 in reaction U6_R9 belongs to category 14.
+Peak 6 in reaction U8_R9 belongs to category 14.
+
+Peak 7 in reaction E3_R9 belongs to category 15.
+Peak 13 in reaction E6_R9 belongs to category 15.
+Peak 7 in reaction N1_R9 belongs to category 15.
+Peak 10 in reaction N2_R9 belongs to category 15.
+Peak 6 in reaction N3_R9 belongs to category 15.
+Peak 12 in reaction N5_R9 belongs to category 15.
+Peak 8 in reaction N7_R9 belongs to category 15.
+Peak 7 in reaction N8_R9 belongs to category 15.
+Peak 13 in reaction U1_R9 belongs to category 15.
+Peak 7 in reaction U4_R9 belongs to category 15.
+Peak 10 in reaction U6_R9 belongs to category 15.
+Peak 7 in reaction U7_R9 belongs to category 15.
+Peak 7 in reaction U8_R9 belongs to category 15.
+
+Peak 19 in reaction E4_R9 belongs to category 16.
+Peak 15 in reaction E7_R9 belongs to category 16.
+
+Peak 7 in reaction E6_R5 belongs to category 17.
+Peak 5 in reaction E7_R5 belongs to category 17.
+
+Peak 5 in reaction E6_R9 belongs to category 18.
+Peak 6 in reaction E6_R9 belongs to category 18.
+Peak 5 in reaction E6_R10 belongs to category 18.
+Peak 7 in reaction N1_R10 belongs to category 18.
+Peak 5 in reaction N6_R4 belongs to category 18.
+
+Peak 25 in reaction E6_R9 belongs to category 19.
+Peak 32 in reaction E6_R10 belongs to category 19.
+
+Peak 12 in reaction E7_R4 belongs to category 20.
+Peak 26 in reaction N1_R4 belongs to category 20.
+Peak 16 in reaction N2_R4 belongs to category 20.
+
+Peak 10 in reaction E8_R2 belongs to category 21.
+
+Peak 10 in reaction N1_R1 belongs to category 22.
+
+Peak 8 in reaction N1_R9 belongs to category 23.
+Peak 11 in reaction N2_R9 belongs to category 23.
+Peak 7 in reaction N3_R9 belongs to category 23.
+Peak 14 in reaction N5_R9 belongs to category 23.
+Peak 9 in reaction U3_R9 belongs to category 23.
+Peak 9 in reaction U4_R9 belongs to category 23.
+Peak 8 in reaction U8_R9 belongs to category 23.
+
+Peak 17 in reaction N1_R10 belongs to category 24.
+Peak 10 in reaction N5_R10 belongs to category 24.
+Peak 22 in reaction U1_R10 belongs to category 24.
+
+Peak 16 in reaction N4_R1 belongs to category 25.
+
+Peak 26 in reaction N6_R1 belongs to category 26.
+
+Peak 10 in reaction N6_R3 belongs to category 27.
+Peak 18 in reaction N6_R4 belongs to category 27.
+Peak 21 in reaction N6_R6 belongs to category 27.
+Peak 21 in reaction N6_R7 belongs to category 27.
+Peak 7 in reaction N6_R9 belongs to category 27.
+Peak 10 in reaction N6_R12 belongs to category 27.
+
+Peak 18 in reaction N6_R6 belongs to category 28.
+
+Peak 7 in reaction N6_R12 belongs to category 29.
+
+Peak 9 in reaction N8_R2 belongs to category 30.
+Peak 11 in reaction U3_R2 belongs to category 30.
+
+Peak 8 in reaction N8_R6 belongs to category 31.
+Peak 9 in reaction U3_R6 belongs to category 31.
+
+Peak 16 in reaction U1_R1 belongs to category 32.
+
+Peak 22 in reaction U1_R4 belongs to category 33.
+Peak 21 in reaction U1_R6 belongs to category 33.
+Peak 11 in reaction U1_R7 belongs to category 33.
+Peak 21 in reaction U1_R9 belongs to category 33.
+
+Peak 18 in reaction U1_R6 belongs to category 34.
+
+Peak 19 in reaction U2_R1 belongs to category 35.
+
+Peak 29 in reaction U2_R4 belongs to category 36.
+Peak 30 in reaction U2_R4 belongs to category 36.
+Peak 17 in reaction U2_R6 belongs to category 36.
+
+Peak 8 in reaction U2_R8 belongs to category 37.
+
+Peak 5 in reaction U3_R2 belongs to category 38.
+Peak 7 in reaction U3_R6 belongs to category 38.
+
+Peak 12 in reaction U4_R2 belongs to category 39.
+
+Peak 22 in reaction U6_R6 belongs to category 40.
+Peak 17 in reaction U6_R10 belongs to category 40.
+
+Peak 15 in reaction U6_R7 belongs to category 41.
+
+Peak 6 in reaction U7_R7 belongs to category 42.
+Peak 10 in reaction U7_R9 belongs to category 42.
+Peak 13 in reaction U7_R10 belongs to category 42.
+Peak 14 in reaction U7_R10 belongs to category 42.

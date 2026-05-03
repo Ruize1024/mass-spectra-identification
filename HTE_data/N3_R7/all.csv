@@ -1,0 +1,7 @@
+﻿#Peaks: + TIC Scan - N3-R7.D (N3-R7.D)
+#
+Peak,Center X,Area,Area %,Height,Max Y,Base Peak,Type,Width,SNR,Capacity Factor,Name,Cpd,Plates,PlatesPerMeter,Resolution,Saturated,Symmetry,TailingFactor,FWHM,Notes,RI
+1,6.122,41885781.91,100,10311187.17,10780514,55,,0.202,,,,,,,,,0.26,,0.064,,
+2,7.745,737088.86,1.76,523682.6,1000279,71,,0.095,,,,,,,,,2.12,,0.019,,
+3,9.313,1280709.1,3.06,353314.26,1040667,18,,0.207,,,,,,,,,2.8,,0.038,,
+4,9.854,17023217.41,40.64,5009529.63,5724654,59,,0.236,,,,,,,,,8.95,,0.038,,
