@@ -52,6 +52,8 @@ conda activate mlp-rf
 pip install -r requirements.txt
 ```
 
+The download time for the dependencies depends on the network speed, but it generally does not exceed 5 minutes.
+
 ## Demo
 
-The Jupyter notebook file ***model_train_example.ipynb*** in the ***example*** folder presents an example of training the MLP-RF model using the electron ionization mass spectrometry–SMILES structure dataset from the NIST14 database, including model performance evaluation and the training process for classifying high-throughput experimental results. Another Jupyter notebook file ***model_predict_example.ipynb*** in the same folder demonstrates the application of this classification model to categorize 4,103 EI-MS analysis results generated from 288 reaction combinations in high-throughput experiments to identify initial hits. Due to copyright restrictions, the NIST14 database used as training and testing datasets need to be added separately.
+The Jupyter notebook file ***model_train_example.ipynb*** in the ***example*** folder presents an example of training the MLP-RF model using the electron ionization mass spectrometry–SMILES structure dataset from the NIST14 database, including model performance evaluation and the training process for classifying high-throughput experimental results. Another Jupyter notebook file ***model_predict_example.ipynb*** in the same folder demonstrates the application of this classification model to categorize 4,103 EI-MS analysis results generated from 288 reaction combinations in high-throughput experiments to identify initial hits. Due to copyright restrictions, the NIST14 database used as training and testing datasets need to be added separately. For the training and testing processes, the runtime generally does not exceed 30 minutes when using only the CPU for computation. For the processing of high-throughput experimental results, the runtime generally does not exceed 3 minutes when using only the CPU for computation.
